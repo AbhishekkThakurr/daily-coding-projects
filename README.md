@@ -38,3 +38,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 15 | [Responsive Photo Gallery](day-015-html-css-photo-gallery/) | HTML/CSS | CSS Grid auto-fit/minmax, aspect-ratio, gradients, :hover scale, media query |
 | 16 | [Selection Sort](day-016-c-selection-sort/) | C | Arrays, nested loops, minimum-index search, swapping, argc/argv |
 | 16 | [Caesar Cipher](day-016-python-caesar-cipher/) | Python | Functions, ord/chr, modulo wrap-around, argparse |
+| 17 | [Roman Numeral Converter](day-017-javascript-roman-numeral-converter/) | JavaScript | Greedy algorithm, regex validation, right-to-left parsing, round trip check |
+| 17 | [Hotel Bookings Analysis](day-017-sql-hotel-bookings/) | SQL | 3-table JOINs, LEFT JOIN, GROUP BY + HAVING, CASE |
