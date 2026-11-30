@@ -40,3 +40,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 16 | [Caesar Cipher](day-016-python-caesar-cipher/) | Python | Functions, ord/chr, modulo wrap-around, argparse |
 | 17 | [Roman Numeral Converter](day-017-javascript-roman-numeral-converter/) | JavaScript | Greedy algorithm, regex validation, right-to-left parsing, round trip check |
 | 17 | [Hotel Bookings Analysis](day-017-sql-hotel-bookings/) | SQL | 3-table JOINs, LEFT JOIN, GROUP BY + HAVING, CASE |
+| 18 | [Anagram Checker](day-018-java-anagram-checker/) | Java | Frequency array int[26], char - 'a' indexing, toLowerCase, command-line args |
+| 18 | [Responsive Navbar](day-018-html-css-responsive-navbar/) | HTML/CSS | Flexbox, position sticky, checkbox hack, :checked sibling selector, media query |
