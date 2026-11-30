@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Navbar — Day 18</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">CodeDaily</a>
+
+    <!-- Pure-CSS mobile menu toggle (checkbox hack, no JavaScript) -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="nav-links">
+      <a href="#" class="active">Home</a>
+      <a href="#">Projects</a>
+      <a href="#">Notes</a>
+      <a href="#">About</a>
+      <a href="#" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <h1>Resize the window</h1>
+    <p>
+      On a wide screen the links sit in a row. Below 640px they hide
+      behind a hamburger icon — tap it and the menu slides down.
+      All of it is HTML and CSS only, no JavaScript.
+    </p>
+  </main>
+</body>
+</html>
