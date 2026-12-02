@@ -44,3 +44,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 18 | [Responsive Navbar](day-018-html-css-responsive-navbar/) | HTML/CSS | Flexbox, position sticky, checkbox hack, :checked sibling selector, media query |
 | 19 | [Insertion Sort](day-019-c-insertion-sort/) | C | Arrays, key variable, shifting elements, argc/argv, scanf validation |
 | 19 | [Sieve of Eratosthenes](day-019-python-sieve-of-eratosthenes/) | Python | Boolean lists, nested loops, math.isqrt, argparse |
+| 20 | [Stack Implementation](day-020-javascript-stack-implementation/) | JavaScript | Classes, LIFO, push/pop/peek, throw/try-catch, process.argv |
+| 20 | [Hospital Patients & Appointments Analysis](day-020-sql-hospital-patients/) | SQL | 3-table JOINs, LEFT JOIN, GROUP BY + HAVING, CASE |
