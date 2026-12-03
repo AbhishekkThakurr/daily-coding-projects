@@ -46,3 +46,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 19 | [Sieve of Eratosthenes](day-019-python-sieve-of-eratosthenes/) | Python | Boolean lists, nested loops, math.isqrt, argparse |
 | 20 | [Stack Implementation](day-020-javascript-stack-implementation/) | JavaScript | Classes, LIFO, push/pop/peek, throw/try-catch, process.argv |
 | 20 | [Hospital Patients & Appointments Analysis](day-020-sql-hospital-patients/) | SQL | 3-table JOINs, LEFT JOIN, GROUP BY + HAVING, CASE |
+| 21 | [Matrix Multiplication](day-021-java-matrix-multiplication/) | Java | 2D arrays, triple nested loop, dimension validation, command-line args |
+| 21 | [Product Cards](day-021-html-css-product-card/) | HTML/CSS | CSS Grid auto-fit/minmax, absolute badge, hover lift, gradients, media query |
