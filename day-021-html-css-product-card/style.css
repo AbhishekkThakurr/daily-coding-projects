@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: #f4f6fb;
+  color: #1f2430;
+}
+
+.page {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 40px 20px 56px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #5b6472;
+  margin: 8px 0 32px;
+}
+
+/* Responsive grid: as many 260px+ columns as fit, wrapping to one on phones */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px 22px 22px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(31, 36, 48, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(31, 36, 48, 0.14);
+}
+
+/* Corner badge, positioned relative to the card */
+.badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #e63946;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.badge.new {
+  background: #2a9d8f;
+}
+
+.thumb {
+  font-size: 3.4rem;
+  padding: 26px 0 14px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.thumb-a { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+.thumb-b { background: linear-gradient(135deg, #dcfce7, #bbf7d0); }
+.thumb-c { background: linear-gradient(135deg, #fef9c3, #fde68a); }
+
+.card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.desc {
+  color: #5b6472;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  min-height: 2.8em;
+}
+
+.rating {
+  color: #f59e0b;
+  margin: 10px 0 6px;
+  font-size: 0.95rem;
+}
+
+.rating span {
+  color: #5b6472;
+  font-weight: 600;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.price s {
+  color: #9aa3b2;
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.btn {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #2563eb;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+.btn:active {
+  background: #1e40af;
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 28px 14px 40px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
