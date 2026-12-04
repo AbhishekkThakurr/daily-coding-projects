@@ -48,3 +48,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 20 | [Hospital Patients & Appointments Analysis](day-020-sql-hospital-patients/) | SQL | 3-table JOINs, LEFT JOIN, GROUP BY + HAVING, CASE |
 | 21 | [Matrix Multiplication](day-021-java-matrix-multiplication/) | Java | 2D arrays, triple nested loop, dimension validation, command-line args |
 | 21 | [Product Cards](day-021-html-css-product-card/) | HTML/CSS | CSS Grid auto-fit/minmax, absolute badge, hover lift, gradients, media query |
+| 22 | [Tower of Hanoi](day-022-c-tower-of-hanoi/) | C | Recursion, base case, call stack, 2^n - 1 moves, argc/argv |
+| 22 | [Merge Sort](day-022-python-merge-sort/) | Python | Divide and conquer, recursion, two-pointer merge, list slicing, --verbose flag |
