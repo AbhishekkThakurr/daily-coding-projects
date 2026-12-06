@@ -52,3 +52,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 22 | [Merge Sort](day-022-python-merge-sort/) | Python | Divide and conquer, recursion, two-pointer merge, list slicing, --verbose flag |
 | 23 | [Quick Sort](day-023-javascript-quick-sort/) | JavaScript | Lomuto partition, pivot, in-place recursion, process.argv, readline fallback |
 | 23 | [Flight Bookings Analysis](day-023-sql-flight-bookings/) | SQL | 3-table JOINs, LEFT JOIN, GROUP BY + HAVING, CASE |
+| 24 | [Queue Implementation](day-024-java-queue-implementation/) | Java | Circular array, FIFO, front/rear indices, modulo wrap-around |
+| 24 | [FAQ Accordion](day-024-html-css-faq-accordion/) | HTML/CSS | details/summary, [open] selector, ::after icon, transition, media query |
