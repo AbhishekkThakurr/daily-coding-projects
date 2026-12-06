@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ Accordion — Day 24 (HTML/CSS)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 48px 16px;
+  }
+
+  .faq {
+    width: 100%;
+    max-width: 640px;
+  }
+
+  .faq h1 {
+    font-size: 1.75rem;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+  .faq .subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 28px;
+  }
+
+  /* Each item is a <details> element: the browser handles open/close
+     with no JavaScript at all. */
+  .faq details {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+  }
+
+  .faq details[open] {
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    border-color: #c7d2fe;
+  }
+
+  .faq summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 16px 20px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .faq summary::-webkit-details-marker { display: none; }
+
+  .faq summary:hover { background: #f8fafc; }
+
+  /* Plus/minus indicator drawn with CSS, rotates when open. */
+  .faq summary::after {
+    content: "+";
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #4f46e5;
+    transition: transform 0.25s ease;
+    flex-shrink: 0;
+  }
+
+  .faq details[open] summary::after {
+    transform: rotate(45deg);
+  }
+
+  .faq .answer {
+    padding: 0 20px 18px;
+    color: #475569;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 480px) {
+    .faq h1 { font-size: 1.4rem; }
+    .faq summary { padding: 14px 16px; }
+    .faq .answer { padding: 0 16px 16px; }
+  }
+</style>
+</head>
+<body>
+  <main class="faq">
+    <h1>Frequently Asked Questions</h1>
+    <p class="subtitle">Click a question to reveal its answer. No JavaScript needed.</p>
+
+    <details>
+      <summary>What is this page built with?</summary>
+      <p class="answer">Plain HTML and CSS only. The expanding behaviour comes from the built-in
+      <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code> elements, which every modern
+      browser supports natively.</p>
+    </details>
+
+    <details>
+      <summary>How does the plus icon rotate?</summary>
+      <p class="answer">The icon is a CSS <code>::after</code> pseudo-element on the summary.
+      When the parent <code>details</code> element gains the <code>open</code> attribute, a CSS
+      rule rotates the icon by 45 degrees, turning the plus into a cross.</p>
+    </details>
+
+    <details>
+      <summary>Is it accessible?</summary>
+      <p class="answer">Yes. Because it uses native elements, keyboard users can tab to a question
+      and toggle it with Enter or Space, and screen readers announce the expanded state
+      automatically.</p>
+    </details>
+
+    <details>
+      <summary>Can only one answer stay open at a time?</summary>
+      <p class="answer">By default each item toggles independently. In newer browsers you can
+      group items with the same <code>name</code> attribute on <code>details</code> to make the
+      accordion exclusive, still without any JavaScript.</p>
+    </details>
+
+    <details>
+      <summary>How do I customise the colours?</summary>
+      <p class="answer">Edit the values in the <code>&lt;style&gt;</code> block: the accent colour
+      is <code>#4f46e5</code>, card borders are <code>#e2e8f0</code>, and the page background is
+      a two-stop linear gradient.</p>
+    </details>
+  </main>
+</body>
+</html>
