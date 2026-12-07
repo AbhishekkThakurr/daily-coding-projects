@@ -54,3 +54,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 23 | [Flight Bookings Analysis](day-023-sql-flight-bookings/) | SQL | 3-table JOINs, LEFT JOIN, GROUP BY + HAVING, CASE |
 | 24 | [Queue Implementation](day-024-java-queue-implementation/) | Java | Circular array, FIFO, front/rear indices, modulo wrap-around |
 | 24 | [FAQ Accordion](day-024-html-css-faq-accordion/) | HTML/CSS | details/summary, [open] selector, ::after icon, transition, media query |
+| 25 | [Matrix Addition](day-025-c-matrix-addition/) | C | 2D arrays, nested loops, row-major access, scanf validation |
+| 25 | [Rock Paper Scissors Game](day-025-python-rock-paper-scissors/) | Python | random.choice, dict lookup tables, argparse, input validation |
