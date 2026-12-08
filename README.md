@@ -56,3 +56,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 24 | [FAQ Accordion](day-024-html-css-faq-accordion/) | HTML/CSS | details/summary, [open] selector, ::after icon, transition, media query |
 | 25 | [Matrix Addition](day-025-c-matrix-addition/) | C | 2D arrays, nested loops, row-major access, scanf validation |
 | 25 | [Rock Paper Scissors Game](day-025-python-rock-paper-scissors/) | Python | random.choice, dict lookup tables, argparse, input validation |
+| 26 | [Linked List Implementation](day-026-javascript-linked-list/) | JavaScript | Classes, nodes and next pointers, insert/delete/search, in-place reverse |
+| 26 | [Restaurant Orders Analysis](day-026-sql-restaurant-orders/) | SQL | 3-table JOINs, GROUP BY + HAVING, subquery in FROM, LEFT JOIN anti-join |
