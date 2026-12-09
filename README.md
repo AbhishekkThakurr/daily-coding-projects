@@ -58,3 +58,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 25 | [Rock Paper Scissors Game](day-025-python-rock-paper-scissors/) | Python | random.choice, dict lookup tables, argparse, input validation |
 | 26 | [Linked List Implementation](day-026-javascript-linked-list/) | JavaScript | Classes, nodes and next pointers, insert/delete/search, in-place reverse |
 | 26 | [Restaurant Orders Analysis](day-026-sql-restaurant-orders/) | SQL | 3-table JOINs, GROUP BY + HAVING, subquery in FROM, LEFT JOIN anti-join |
+| 27 | [Binary to Decimal Converter](day-027-java-binary-to-decimal/) | Java | Positional weights, right-to-left charAt scan, IllegalArgumentException validation |
+| 27 | [Vertical Timeline](day-027-html-css-timeline/) | HTML/CSS | ::before centre line, :nth-child(even) alternating cards, ::after dots, media query |
