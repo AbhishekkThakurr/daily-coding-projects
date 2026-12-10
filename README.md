@@ -60,3 +60,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 26 | [Restaurant Orders Analysis](day-026-sql-restaurant-orders/) | SQL | 3-table JOINs, GROUP BY + HAVING, subquery in FROM, LEFT JOIN anti-join |
 | 27 | [Binary to Decimal Converter](day-027-java-binary-to-decimal/) | Java | Positional weights, right-to-left charAt scan, IllegalArgumentException validation |
 | 27 | [Vertical Timeline](day-027-html-css-timeline/) | HTML/CSS | ::before centre line, :nth-child(even) alternating cards, ::after dots, media query |
+| 28 | [Second Largest Element](day-028-c-second-largest/) | C | Single-pass top-two scan, distinct values, strtol validation, argc/argv |
+| 28 | [Prime Factorization](day-028-python-prime-factorization/) | Python | Trial division, math.isqrt bound, dict of exponents, argparse |
