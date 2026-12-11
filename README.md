@@ -62,3 +62,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 27 | [Vertical Timeline](day-027-html-css-timeline/) | HTML/CSS | ::before centre line, :nth-child(even) alternating cards, ::after dots, media query |
 | 28 | [Second Largest Element](day-028-c-second-largest/) | C | Single-pass top-two scan, distinct values, strtol validation, argc/argv |
 | 28 | [Prime Factorization](day-028-python-prime-factorization/) | Python | Trial division, math.isqrt bound, dict of exponents, argparse |
+| 29 | [Array Chunker](day-029-javascript-array-chunker/) | JavaScript | Array.slice windows, stepped for loop, input validation, process.argv |
+| 29 | [Movie Rentals Analysis](day-029-sql-movie-rentals/) | SQL | 3-table JOINs, GROUP BY with SUM, anti-join, NULL for unreturned rentals |
