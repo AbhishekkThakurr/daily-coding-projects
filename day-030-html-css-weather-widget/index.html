@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Widget UI</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: linear-gradient(160deg, #0f2a4a 0%, #1d5f8a 55%, #3a9ad9 100%);
+    color: #ffffff;
+  }
+
+  .widget {
+    width: 100%;
+    max-width: 560px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 24px;
+    padding: 32px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+  }
+
+  .place {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .place h1 { font-size: 1.6rem; font-weight: 600; }
+  .place p { opacity: 0.85; font-size: 0.95rem; }
+
+  .now {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin: 28px 0 8px;
+    flex-wrap: wrap;
+  }
+
+  .sun {
+    width: 88px;
+    height: 88px;
+    flex: none;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #fff3b0, #ffd23f 60%, #f59e0b);
+    box-shadow: 0 0 0 14px rgba(255, 210, 63, 0.18),
+                0 0 44px rgba(255, 210, 63, 0.55);
+  }
+
+  .temp { font-size: 4.2rem; font-weight: 300; line-height: 1; }
+  .condition { font-size: 1.1rem; opacity: 0.92; margin-top: 6px; }
+  .range { opacity: 0.8; font-size: 0.95rem; margin-top: 4px; }
+
+  .details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 26px 0;
+  }
+
+  .detail {
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    padding: 14px 10px;
+    text-align: center;
+  }
+
+  .detail .label {
+    display: block;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.75;
+    margin-bottom: 6px;
+  }
+
+  .detail .value { font-size: 1.05rem; font-weight: 600; }
+
+  .forecast {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    padding-top: 20px;
+  }
+
+  .day {
+    text-align: center;
+    padding: 12px 4px;
+    border-radius: 14px;
+    transition: background 0.25s ease, transform 0.25s ease;
+  }
+
+  .day:hover {
+    background: rgba(255, 255, 255, 0.16);
+    transform: translateY(-4px);
+  }
+
+  .day .name { font-size: 0.85rem; opacity: 0.85; }
+  .day .icon { font-size: 1.5rem; margin: 8px 0; }
+  .day .hi { font-weight: 600; }
+  .day .lo { opacity: 0.7; font-size: 0.9rem; }
+
+  @media (max-width: 520px) {
+    .widget { padding: 24px 18px; }
+    .temp { font-size: 3.2rem; }
+    .sun { width: 64px; height: 64px; }
+    .details { grid-template-columns: repeat(2, 1fr); }
+    .forecast { grid-template-columns: repeat(5, 1fr); gap: 4px; }
+    .day .icon { font-size: 1.2rem; }
+  }
+</style>
+</head>
+<body>
+  <main class="widget">
+    <section class="place">
+      <h1>Panipat, Haryana</h1>
+      <p>Saturday, 12 December</p>
+    </section>
+
+    <section class="now">
+      <div class="sun" aria-hidden="true"></div>
+      <div>
+        <p class="temp">24&deg;C</p>
+        <p class="condition">Sunny and clear</p>
+        <p class="range">H: 26&deg; &nbsp; L: 11&deg; &nbsp;&middot;&nbsp; Feels like 25&deg;</p>
+      </div>
+    </section>
+
+    <section class="details">
+      <div class="detail"><span class="label">Humidity</span><span class="value">48%</span></div>
+      <div class="detail"><span class="label">Wind</span><span class="value">11 km/h</span></div>
+      <div class="detail"><span class="label">UV Index</span><span class="value">5 (Mod.)</span></div>
+      <div class="detail"><span class="label">Rain</span><span class="value">0%</span></div>
+    </section>
+
+    <section class="forecast" aria-label="Five day forecast">
+      <div class="day"><p class="name">Today</p><p class="icon">&#9728;</p><p class="hi">26&deg;</p><p class="lo">11&deg;</p></div>
+      <div class="day"><p class="name">Sun</p><p class="icon">&#9728;</p><p class="hi">25&deg;</p><p class="lo">10&deg;</p></div>
+      <div class="day"><p class="name">Mon</p><p class="icon">&#9925;</p><p class="hi">23&deg;</p><p class="lo">10&deg;</p></div>
+      <div class="day"><p class="name">Tue</p><p class="icon">&#9729;</p><p class="hi">21&deg;</p><p class="lo">9&deg;</p></div>
+      <div class="day"><p class="name">Wed</p><p class="icon">&#9728;</p><p class="hi">24&deg;</p><p class="lo">10&deg;</p></div>
+    </section>
+  </main>
+</body>
+</html>
