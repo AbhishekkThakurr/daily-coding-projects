@@ -64,3 +64,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 28 | [Prime Factorization](day-028-python-prime-factorization/) | Python | Trial division, math.isqrt bound, dict of exponents, argparse |
 | 29 | [Array Chunker](day-029-javascript-array-chunker/) | JavaScript | Array.slice windows, stepped for loop, input validation, process.argv |
 | 29 | [Movie Rentals Analysis](day-029-sql-movie-rentals/) | SQL | 3-table JOINs, GROUP BY with SUM, anti-join, NULL for unreturned rentals |
+| 30 | [Perfect Number Checker](day-030-java-perfect-number/) | Java | Proper-divisor pairs up to sqrt(n), ArrayList, StringBuilder, command-line args |
+| 30 | [Weather Widget UI](day-030-html-css-weather-widget/) | HTML/CSS | Glassmorphism, backdrop-filter blur, radial-gradient sun, CSS Grid, :hover lift, media query |
