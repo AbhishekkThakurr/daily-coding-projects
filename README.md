@@ -68,3 +68,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 30 | [Weather Widget UI](day-030-html-css-weather-widget/) | HTML/CSS | Glassmorphism, backdrop-filter blur, radial-gradient sun, CSS Grid, :hover lift, media query |
 | 31 | [Matrix Transpose](day-031-c-matrix-transpose/) | C | 2D arrays, nested loops, transpose[j][i] = matrix[i][j], scanf validation |
 | 31 | [Collatz Sequence Explorer](day-031-python-collatz-sequence/) | Python | while loop, conditional expression, list building, argparse |
+| 32 | [Event Emitter](day-032-javascript-event-emitter/) | JavaScript | Classes, Map of Sets, closures, rest/spread args, pub/sub pattern |
+| 32 | [University Course Enrollments Analysis](day-032-sql-university-enrollments/) | SQL | Junction table, 3-table JOINs, GROUP BY + HAVING, COUNT(DISTINCT), IS NULL |
