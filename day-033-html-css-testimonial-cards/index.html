@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimonial Cards</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff 0%, #fdf4ff 100%);
+    min-height: 100vh;
+    padding: 48px 20px;
+    color: #1f2430;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 8px;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #5b6172;
+    margin-bottom: 36px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    max-width: 1020px;
+    margin: 0 auto;
+  }
+
+  .card {
+    position: relative;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 32px 26px 26px;
+    box-shadow: 0 6px 24px rgba(31, 36, 48, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 34px rgba(31, 36, 48, 0.14);
+  }
+
+  /* Big decorative quote mark, drawn with generated content */
+  .card::before {
+    content: "\201C";
+    position: absolute;
+    top: 2px;
+    left: 18px;
+    font-size: 4.5rem;
+    line-height: 1;
+    color: #c7d2fe;
+    font-family: Georgia, serif;
+  }
+
+  .stars {
+    color: #f59e0b;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+    position: relative;
+  }
+
+  blockquote {
+    line-height: 1.6;
+    color: #343a4a;
+    margin-bottom: 22px;
+    position: relative;
+  }
+
+  .person {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  /* Initials avatar: a coloured circle, no image needed */
+  .avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #ffffff;
+    flex-shrink: 0;
+  }
+
+  .avatar--a { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
+  .avatar--b { background: linear-gradient(135deg, #ec4899, #f43f5e); }
+  .avatar--c { background: linear-gradient(135deg, #0ea5e9, #22c55e); }
+
+  .name { font-weight: 700; }
+  .role { font-size: 0.85rem; color: #5b6172; }
+
+  @media (max-width: 560px) {
+    body { padding: 32px 14px; }
+    h1 { font-size: 1.5rem; }
+    .card { padding: 28px 20px 22px; }
+  }
+</style>
+</head>
+<body>
+
+  <h1>What our students say</h1>
+  <p class="subtitle">Real words from learners in the daily coding batch.</p>
+
+  <section class="cards">
+
+    <article class="card">
+      <div class="stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <blockquote>
+        Small daily programs changed everything for me. One concept a day,
+        fully understood, beats ten chapters skimmed in a weekend.
+      </blockquote>
+      <div class="person">
+        <div class="avatar avatar--a">AK</div>
+        <div>
+          <div class="name">Abhishek Kumar</div>
+          <div class="role">BTech CSE, 2nd year</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="stars" aria-label="Rated 5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <blockquote>
+        The READMEs with sample runs make revision easy. I can see exactly
+        what the program should print before I even run it.
+      </blockquote>
+      <div class="person">
+        <div class="avatar avatar--b">PS</div>
+        <div>
+          <div class="name">Priya Sharma</div>
+          <div class="role">BTech CSE, 3rd year</div>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="stars" aria-label="Rated 4 out of 5">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+      <blockquote>
+        Rotating languages every day keeps it fresh — C one day, SQL the
+        next. My GitHub graph finally looks like I actually code.
+      </blockquote>
+      <div class="person">
+        <div class="avatar avatar--c">RV</div>
+        <div>
+          <div class="name">Rahul Verma</div>
+          <div class="role">BTech IT, 2nd year</div>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+</body>
+</html>
