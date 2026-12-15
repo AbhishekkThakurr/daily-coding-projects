@@ -70,3 +70,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 31 | [Collatz Sequence Explorer](day-031-python-collatz-sequence/) | Python | while loop, conditional expression, list building, argparse |
 | 32 | [Event Emitter](day-032-javascript-event-emitter/) | JavaScript | Classes, Map of Sets, closures, rest/spread args, pub/sub pattern |
 | 32 | [University Course Enrollments Analysis](day-032-sql-university-enrollments/) | SQL | Junction table, 3-table JOINs, GROUP BY + HAVING, COUNT(DISTINCT), IS NULL |
+| 33 | [Harshad Number Checker](day-033-java-harshad-number/) | Java | Digit extraction %10 /10, methods, command-line args, NumberFormatException |
+| 33 | [Testimonial Cards](day-033-html-css-testimonial-cards/) | HTML/CSS | CSS Grid auto-fit/minmax, ::before quote mark, gradient initials avatars, :hover lift, media query |
