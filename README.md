@@ -72,3 +72,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 32 | [University Course Enrollments Analysis](day-032-sql-university-enrollments/) | SQL | Junction table, 3-table JOINs, GROUP BY + HAVING, COUNT(DISTINCT), IS NULL |
 | 33 | [Harshad Number Checker](day-033-java-harshad-number/) | Java | Digit extraction %10 /10, methods, command-line args, NumberFormatException |
 | 33 | [Testimonial Cards](day-033-html-css-testimonial-cards/) | HTML/CSS | CSS Grid auto-fit/minmax, ::before quote mark, gradient initials avatars, :hover lift, media query |
+| 34 | [Array Rotation](day-034-c-array-rotation/) | C | Reversal algorithm, two-pointer swap, k %= n normalisation, strtol validation |
+| 34 | [Morse Code Translator](day-034-python-morse-code-translator/) | Python | Dict lookup + reversed dict, string split/join, argparse, ValueError handling |
