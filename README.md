@@ -74,3 +74,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 33 | [Testimonial Cards](day-033-html-css-testimonial-cards/) | HTML/CSS | CSS Grid auto-fit/minmax, ::before quote mark, gradient initials avatars, :hover lift, media query |
 | 34 | [Array Rotation](day-034-c-array-rotation/) | C | Reversal algorithm, two-pointer swap, k %= n normalisation, strtol validation |
 | 34 | [Morse Code Translator](day-034-python-morse-code-translator/) | Python | Dict lookup + reversed dict, string split/join, argparse, ValueError handling |
+| 35 | [Priority Queue](day-035-javascript-priority-queue/) | JavaScript | Min-heap in an array, bubble-up/sink-down, classes, private methods |
+| 35 | [Fitness Club Memberships Analysis](day-035-sql-fitness-club-memberships/) | SQL | 3-table JOINs, GROUP BY + HAVING, anti-join, AVG subquery |
