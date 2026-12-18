@@ -76,3 +76,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 34 | [Morse Code Translator](day-034-python-morse-code-translator/) | Python | Dict lookup + reversed dict, string split/join, argparse, ValueError handling |
 | 35 | [Priority Queue](day-035-javascript-priority-queue/) | JavaScript | Min-heap in an array, bubble-up/sink-down, classes, private methods |
 | 35 | [Fitness Club Memberships Analysis](day-035-sql-fitness-club-memberships/) | SQL | 3-table JOINs, GROUP BY + HAVING, anti-join, AVG subquery |
+| 36 | [Counting Sort](day-036-java-counting-sort/) | Java | Frequency array, O(n + k), input validation, command-line args |
+| 36 | [Music Player UI](day-036-html-css-music-player/) | HTML/CSS | conic-gradient vinyl, @keyframes spin, Flexbox controls, progress bar, media query |
