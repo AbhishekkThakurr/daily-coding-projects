@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Player UI</title>
+<style>
+  * { box-sizing: border-box; margin: 0; font-family: Arial, Helvetica, sans-serif; }
+  body { min-height: 100vh; display: grid; place-items: center; background: linear-gradient(135deg, #1e1b4b, #0f172a); color: #f8fafc; padding: 20px; }
+  .player { width: min(340px, 100%); background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); border-radius: 24px; padding: 28px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+  .cover { width: 190px; height: 190px; margin: 0 auto 22px; border-radius: 50%; background: conic-gradient(#8b5cf6, #ec4899, #f59e0b, #22c55e, #8b5cf6); display: grid; place-items: center; animation: spin 14s linear infinite; }
+  .cover::after { content: ""; width: 54px; height: 54px; border-radius: 50%; background: #0f172a; border: 6px solid rgba(255,255,255,.85); }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  h1 { font-size: 1.35rem; margin-bottom: 6px; }
+  .artist { color: #cbd5e1; margin-bottom: 24px; }
+  .progress { height: 6px; border-radius: 999px; background: rgba(255,255,255,.18); overflow: hidden; }
+  .progress span { display: block; width: 42%; height: 100%; background: linear-gradient(90deg, #8b5cf6, #ec4899); border-radius: inherit; }
+  .times { display: flex; justify-content: space-between; color: #cbd5e1; font-size: .85rem; margin: 8px 0 22px; }
+  .controls { display: flex; align-items: center; justify-content: center; gap: 18px; }
+  button { border: 0; cursor: pointer; color: #f8fafc; background: rgba(255,255,255,.12); width: 48px; height: 48px; border-radius: 50%; font-size: 1rem; transition: transform .2s, background .2s; }
+  button:hover { transform: translateY(-2px); background: rgba(255,255,255,.22); }
+  .play { width: 64px; height: 64px; font-size: 1.35rem; background: linear-gradient(135deg, #8b5cf6, #ec4899); }
+  @media (max-width: 420px) { .cover { width: 160px; height: 160px; } }
+</style>
+</head>
+<body>
+  <main class="player">
+    <div class="cover" aria-hidden="true"></div>
+    <h1>Midnight Drive</h1>
+    <p class="artist">Sample Artist</p>
+    <div class="progress" aria-label="Song progress"><span></span></div>
+    <div class="times"><span>1:42</span><span>4:03</span></div>
+    <div class="controls">
+      <button aria-label="Previous track">&#9198;</button>
+      <button class="play" aria-label="Play">&#9654;</button>
+      <button aria-label="Next track">&#9197;</button>
+    </div>
+  </main>
+</body>
+</html>
