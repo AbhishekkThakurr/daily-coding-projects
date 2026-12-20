@@ -80,3 +80,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 36 | [Music Player UI](day-036-html-css-music-player/) | HTML/CSS | conic-gradient vinyl, @keyframes spin, Flexbox controls, progress bar, media query |
 | 37 | [Linear Search](day-037-c-linear-search/) | C | Single-pass scan, all-match counting, strtol validation, argc/argv |
 | 37 | [Password Generator](day-037-python-password-generator/) | Python | secrets module, guaranteed character groups, Fisher-Yates shuffle, argparse |
+| 38 | [LRU Cache](day-038-javascript-lru-cache/) | JavaScript | Map insertion order, delete-and-re-set recency, private fields, O(1) get/put |
+| 38 | [Music Streaming Analysis](day-038-sql-music-streaming/) | SQL | 3-table JOINs, LEFT JOIN ranking, anti-join, HAVING with subquery |
