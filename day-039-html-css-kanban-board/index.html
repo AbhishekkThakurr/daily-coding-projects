@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanban Board</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    padding: 24px;
+    color: #172b4d;
+  }
+  h1 { color: #fff; font-size: 1.5rem; margin-bottom: 18px; }
+  .board {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+  .column {
+    background: #ebecf0;
+    border-radius: 10px;
+    padding: 12px;
+    width: 280px;
+    flex: 0 0 280px;
+  }
+  .column h2 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #5e6c84;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .count {
+    background: #dfe1e6;
+    border-radius: 10px;
+    padding: 0 8px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 2px rgba(9, 30, 66, 0.25);
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(9, 30, 66, 0.3);
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 4px;
+    padding: 2px 6px;
+    margin-bottom: 6px;
+  }
+  .tag.java { background: #e76f00; }
+  .tag.college { background: #0079bf; }
+  .tag.fitness { background: #61bd4f; }
+  .tag.urgent { background: #eb5a46; }
+  .card p { font-size: 0.9rem; }
+  .add {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: #5e6c84;
+    text-align: left;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  .add:hover { background: rgba(9, 30, 66, 0.08); }
+  @media (max-width: 640px) {
+    body { padding: 14px; }
+    .column { width: 240px; flex-basis: 240px; }
+  }
+</style>
+</head>
+<body>
+  <h1>My Week — Kanban Board</h1>
+  <div class="board">
+    <section class="column">
+      <h2>To Do <span class="count">3</span></h2>
+      <article class="card"><span class="tag college">COLLEGE</span><p>Revise DBMS normalisation notes</p></article>
+      <article class="card"><span class="tag java">JAVA</span><p>Practice array problems (5 questions)</p></article>
+      <article class="card"><span class="tag fitness">FITNESS</span><p>Home workout — push day</p></article>
+      <button class="add">+ Add a card</button>
+    </section>
+    <section class="column">
+      <h2>In Progress <span class="count">2</span></h2>
+      <article class="card"><span class="tag urgent">URGENT</span><p>ETE revision — Front End Engineering-II</p></article>
+      <article class="card"><span class="tag java">JAVA</span><p>Binary tree traversals practice</p></article>
+      <button class="add">+ Add a card</button>
+    </section>
+    <section class="column">
+      <h2>Done <span class="count">2</span></h2>
+      <article class="card"><span class="tag college">COLLEGE</span><p>Cyber Security ETE paper</p></article>
+      <article class="card"><span class="tag java">JAVA</span><p>Day 38 GitHub programs pushed</p></article>
+      <button class="add">+ Add a card</button>
+    </section>
+  </div>
+</body>
+</html>
