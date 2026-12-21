@@ -82,3 +82,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 37 | [Password Generator](day-037-python-password-generator/) | Python | secrets module, guaranteed character groups, Fisher-Yates shuffle, argparse |
 | 38 | [LRU Cache](day-038-javascript-lru-cache/) | JavaScript | Map insertion order, delete-and-re-set recency, private fields, O(1) get/put |
 | 38 | [Music Streaming Analysis](day-038-sql-music-streaming/) | SQL | 3-table JOINs, LEFT JOIN ranking, anti-join, HAVING with subquery |
+| 39 | [Binary Tree Traversal](day-039-java-binary-tree-traversal/) | Java | BST insert, inorder/preorder/postorder recursion, level order with Queue |
+| 39 | [Kanban Board UI](day-039-html-css-kanban-board/) | HTML/CSS | Flexbox columns, card hover lift, colour tags, overflow-x scroll, media query |
