@@ -84,3 +84,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 38 | [Music Streaming Analysis](day-038-sql-music-streaming/) | SQL | 3-table JOINs, LEFT JOIN ranking, anti-join, HAVING with subquery |
 | 39 | [Binary Tree Traversal](day-039-java-binary-tree-traversal/) | Java | BST insert, inorder/preorder/postorder recursion, level order with Queue |
 | 39 | [Kanban Board UI](day-039-html-css-kanban-board/) | HTML/CSS | Flexbox columns, card hover lift, colour tags, overflow-x scroll, media query |
+| 40 | [Student Record using Structures](day-040-c-student-record-structures/) | C | struct, array of structs, dot operator, memcpy, formatted table |
+| 40 | [Hangman Game](day-040-python-hangman-game/) | Python | Sets, argparse, random.Random seed, input validation, scripted demo mode |
