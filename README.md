@@ -86,3 +86,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 39 | [Kanban Board UI](day-039-html-css-kanban-board/) | HTML/CSS | Flexbox columns, card hover lift, colour tags, overflow-x scroll, media query |
 | 40 | [Student Record using Structures](day-040-c-student-record-structures/) | C | struct, array of structs, dot operator, memcpy, formatted table |
 | 40 | [Hangman Game](day-040-python-hangman-game/) | Python | Sets, argparse, random.Random seed, input validation, scripted demo mode |
+| 41 | [Graph BFS Traversal](day-041-javascript-graph-bfs/) | JavaScript | Adjacency list Map, queue with head pointer, visited Set, distance/parent maps, shortest path |
+| 41 | [Car Rentals Analysis](day-041-sql-car-rentals/) | SQL | 3-table JOINs, GROUP BY + HAVING, anti-join, AVG subquery |
