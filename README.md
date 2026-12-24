@@ -88,3 +88,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 40 | [Hangman Game](day-040-python-hangman-game/) | Python | Sets, argparse, random.Random seed, input validation, scripted demo mode |
 | 41 | [Graph BFS Traversal](day-041-javascript-graph-bfs/) | JavaScript | Adjacency list Map, queue with head pointer, visited Set, distance/parent maps, shortest path |
 | 41 | [Car Rentals Analysis](day-041-sql-car-rentals/) | SQL | 3-table JOINs, GROUP BY + HAVING, anti-join, AVG subquery |
+| 42 | [Union-Find (Disjoint Set Union)](day-042-java-union-find/) | Java | Path compression, union by rank, parent/rank arrays, connectivity queries |
+| 42 | [Chat Interface UI](day-042-html-css-chat-interface/) | HTML/CSS | Flexbox bubbles, align-self, @keyframes typing dots, :focus ring, media query |
