@@ -90,3 +90,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 41 | [Car Rentals Analysis](day-041-sql-car-rentals/) | SQL | 3-table JOINs, GROUP BY + HAVING, anti-join, AVG subquery |
 | 42 | [Union-Find (Disjoint Set Union)](day-042-java-union-find/) | Java | Path compression, union by rank, parent/rank arrays, connectivity queries |
 | 42 | [Chat Interface UI](day-042-html-css-chat-interface/) | HTML/CSS | Flexbox bubbles, align-self, @keyframes typing dots, :focus ring, media query |
+| 43 | [Spiral Matrix Traversal](day-043-c-spiral-matrix-traversal/) | C | 2D arrays, four shrinking boundaries, printed counter, argc/argv |
+| 43 | [Sudoku Validator](day-043-python-sudoku-validator/) | Python | Sets, row/column/box checks, argparse, exit codes |
