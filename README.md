@@ -92,3 +92,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 42 | [Chat Interface UI](day-042-html-css-chat-interface/) | HTML/CSS | Flexbox bubbles, align-self, @keyframes typing dots, :focus ring, media query |
 | 43 | [Spiral Matrix Traversal](day-043-c-spiral-matrix-traversal/) | C | 2D arrays, four shrinking boundaries, printed counter, argc/argv |
 | 43 | [Sudoku Validator](day-043-python-sudoku-validator/) | Python | Sets, row/column/box checks, argparse, exit codes |
+| 44 | [Trie (Prefix Tree)](day-044-javascript-trie/) | JavaScript | Classes, Map children, isEndOfWord, DFS prefix search |
+| 44 | [Pharmacy Inventory Analysis](day-044-sql-pharmacy-inventory/) | SQL | 3-table JOINs, GROUP BY + HAVING, anti-join, AVG subquery |
