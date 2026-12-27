@@ -94,3 +94,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 43 | [Sudoku Validator](day-043-python-sudoku-validator/) | Python | Sets, row/column/box checks, argparse, exit codes |
 | 44 | [Trie (Prefix Tree)](day-044-javascript-trie/) | JavaScript | Classes, Map children, isEndOfWord, DFS prefix search |
 | 44 | [Pharmacy Inventory Analysis](day-044-sql-pharmacy-inventory/) | SQL | 3-table JOINs, GROUP BY + HAVING, anti-join, AVG subquery |
+| 45 | [0/1 Knapsack](day-045-java-knapsack/) | Java | DP table dp[i][w], skip-vs-take, traceback, command-line args |
+| 45 | [Step Progress Tracker](day-045-html-css-step-progress/) | HTML/CSS | Flexbox steps, ::after connector lines, done/current states, media query |
