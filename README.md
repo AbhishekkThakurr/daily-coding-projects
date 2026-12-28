@@ -96,3 +96,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 44 | [Pharmacy Inventory Analysis](day-044-sql-pharmacy-inventory/) | SQL | 3-table JOINs, GROUP BY + HAVING, anti-join, AVG subquery |
 | 45 | [0/1 Knapsack](day-045-java-knapsack/) | Java | DP table dp[i][w], skip-vs-take, traceback, command-line args |
 | 45 | [Step Progress Tracker](day-045-html-css-step-progress/) | HTML/CSS | Flexbox steps, ::after connector lines, done/current states, media query |
+| 46 | [Run-Length Encoding](day-046-c-run-length-encoding/) | C | Run scanning, snprintf, strtol, memset, round-trip check |
+| 46 | [Dijkstra's Shortest Path](day-046-python-dijkstra-shortest-path/) | Python | Weighted graph, heapq priority queue, relaxation, path reconstruction |
