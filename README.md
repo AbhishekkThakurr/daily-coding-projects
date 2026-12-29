@@ -98,3 +98,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 45 | [Step Progress Tracker](day-045-html-css-step-progress/) | HTML/CSS | Flexbox steps, ::after connector lines, done/current states, media query |
 | 46 | [Run-Length Encoding](day-046-c-run-length-encoding/) | C | Run scanning, snprintf, strtol, memset, round-trip check |
 | 46 | [Dijkstra's Shortest Path](day-046-python-dijkstra-shortest-path/) | Python | Weighted graph, heapq priority queue, relaxation, path reconstruction |
+| 47 | [Topological Sort](day-047-javascript-topological-sort/) | JavaScript | Kahn's algorithm, indegree, adjacency Map, cycle detection |
+| 47 | [Social Media Posts Analysis](day-047-sql-social-media-posts/) | SQL | LEFT JOIN, anti-join, GROUP BY + HAVING, COUNT(DISTINCT), CASE |
