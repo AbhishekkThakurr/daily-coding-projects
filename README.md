@@ -100,3 +100,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 46 | [Dijkstra's Shortest Path](day-046-python-dijkstra-shortest-path/) | Python | Weighted graph, heapq priority queue, relaxation, path reconstruction |
 | 47 | [Topological Sort](day-047-javascript-topological-sort/) | JavaScript | Kahn's algorithm, indegree, adjacency Map, cycle detection |
 | 47 | [Social Media Posts Analysis](day-047-sql-social-media-posts/) | SQL | LEFT JOIN, anti-join, GROUP BY + HAVING, COUNT(DISTINCT), CASE |
+| 48 | [Longest Common Subsequence](day-048-java-longest-common-subsequence/) | Java | DP table, recurrence, traceback reconstruction, command-line args |
+| 48 | [Modal Dialog UI](day-048-html-css-modal-dialog/) | HTML/CSS | :target overlay, fixed positioning, opacity/visibility + transform transitions, media query |
