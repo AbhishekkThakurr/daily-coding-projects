@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modal Dialog UI — Pure CSS</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  h1 { font-size: 2rem; }
+  p.lead { color: #cbd5e1; max-width: 32rem; line-height: 1.6; }
+
+  .open-btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #082f49;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.8rem 1.6rem;
+    border-radius: 999px;
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  .open-btn:hover { background: #7dd3fc; transform: translateY(-2px); }
+
+  /* The overlay is hidden until the URL fragment matches its id (:target). */
+  .modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.72);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  .modal-overlay:target { opacity: 1; visibility: visible; }
+
+  .modal-card {
+    background: #ffffff;
+    color: #1e293b;
+    max-width: 26rem;
+    width: 100%;
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: left;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+    transform: translateY(16px) scale(0.97);
+    transition: transform 0.3s ease;
+  }
+  .modal-overlay:target .modal-card { transform: translateY(0) scale(1); }
+
+  .modal-card h2 { margin-bottom: 0.75rem; }
+  .modal-card p { color: #475569; line-height: 1.6; margin-bottom: 1.5rem; }
+
+  .modal-actions { display: flex; gap: 0.75rem; justify-content: flex-end; }
+  .btn {
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.6rem 1.2rem;
+    border-radius: 0.6rem;
+    transition: background 0.2s ease;
+  }
+  .btn-cancel { background: #e2e8f0; color: #334155; }
+  .btn-cancel:hover { background: #cbd5e1; }
+  .btn-confirm { background: #0284c7; color: #ffffff; }
+  .btn-confirm:hover { background: #0369a1; }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 1.5rem; }
+    .modal-actions { flex-direction: column-reverse; }
+    .btn { text-align: center; }
+  }
+</style>
+</head>
+<body>
+  <h1>Modal Dialog UI</h1>
+  <p class="lead">
+    A confirmation dialog built with HTML and CSS only — no JavaScript.
+    The dialog opens when the link sets the URL fragment to
+    <code>#confirm-modal</code> and CSS <code>:target</code> matches it.
+  </p>
+  <a class="open-btn" href="#confirm-modal">Delete account…</a>
+
+  <div class="modal-overlay" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h2 id="modal-title">Are you sure?</h2>
+      <p>
+        This action cannot be undone. Your account and all of its data
+        will be permanently deleted.
+      </p>
+      <div class="modal-actions">
+        <a class="btn btn-cancel" href="#">Cancel</a>
+        <a class="btn btn-confirm" href="#">Yes, delete</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
