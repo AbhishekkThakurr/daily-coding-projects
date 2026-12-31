@@ -102,3 +102,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 47 | [Social Media Posts Analysis](day-047-sql-social-media-posts/) | SQL | LEFT JOIN, anti-join, GROUP BY + HAVING, COUNT(DISTINCT), CASE |
 | 48 | [Longest Common Subsequence](day-048-java-longest-common-subsequence/) | Java | DP table, recurrence, traceback reconstruction, command-line args |
 | 48 | [Modal Dialog UI](day-048-html-css-modal-dialog/) | HTML/CSS | :target overlay, fixed positioning, opacity/visibility + transform transitions, media query |
+| 49 | [Heap Sort](day-049-c-heap-sort/) | C | Max-heap in array, heapify sift-down, in-place O(n log n), strtol validation |
+| 49 | [N-Queens Solver](day-049-python-n-queens/) | Python | Backtracking, diagonal sets (row-col / row+col), argparse |
