@@ -106,3 +106,5 @@ One day, several small programs — in the languages a BTech CSE student actuall
 | 49 | [N-Queens Solver](day-049-python-n-queens/) | Python | Backtracking, diagonal sets (row-col / row+col), argparse |
 | 50 | [Interval Merger](day-050-javascript-interval-merger/) | JavaScript | Sort by start, single-pass sweep, Math.max stretch, process.argv parsing |
 | 50 | [Cricket Matches Analysis](day-050-sql-cricket-matches/) | SQL | LEFT JOIN wins table, GROUP BY + HAVING, double self-join aliases, CASE, anti-join |
+| 51 | [KMP Pattern Matching](day-051-java-kmp-pattern-matching/) | Java | LPS table, O(n + m) search, overlapping matches, command-line args |
+| 51 | [Skeleton Loading Screen](day-051-html-css-skeleton-loader/) | HTML/CSS | @keyframes shimmer, gradient sweep, aria-busy, prefers-reduced-motion, media query |
